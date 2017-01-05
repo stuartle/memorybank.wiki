@@ -1,5 +1,5 @@
 # Requirements
-* Create Website/Blog
+* Style Website into Blog Format
 * Provide Login Functionality
 * Track User Data
 * Visualize User Trends in Relation with Total Population Trends
