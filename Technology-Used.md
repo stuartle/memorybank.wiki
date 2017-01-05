@@ -1,7 +1,7 @@
 # Technology Used
 * Visual Studio 2015 Enterprise Edition with Update 3
 * ASP.NET MVC 5
-* R Tools / R.NET
+* R Tools / R.NET / R Studio
 * SQL Server
 * HTML, jQuery, Javascript, Bootstrap
 * Microsoft Project
