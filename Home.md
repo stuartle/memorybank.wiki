@@ -11,3 +11,6 @@ Could be used to analyze RGB colors to determine mood of picture (blue is sad)
 
 https://rdotnet.codeplex.com
 Integrating R Tools with C# in Visual Studio
+
+http://www.stumbleupon.com
+semi-similar website
