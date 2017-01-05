@@ -14,3 +14,6 @@ Integrating R Tools with C# in Visual Studio
 
 http://www.stumbleupon.com
 semi-similar website
+
+https://www.asp.net/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
+MVC 5 Tutorial
